@@ -1,0 +1,6 @@
+---
+- name: roles
+  hosts: all
+  gather_facts: yes
+  roles:
+    - sample

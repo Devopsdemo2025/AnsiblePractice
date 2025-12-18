@@ -1,0 +1,12 @@
+---
+# tasks file for sample
+- name: copying the file
+  copy:
+    src: demo.txt
+    dest: /home/ubuntu
+- name: copying the template
+  template:
+    src: templates/1.j2
+    dest: /home/ubuntu
+  notify: show_msg
+
